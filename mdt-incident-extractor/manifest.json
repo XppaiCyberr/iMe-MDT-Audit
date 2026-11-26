@@ -2,6 +2,8 @@
   "manifest_version": 3,
   "name": "iMe MDT Audit",
   "version": "1.0.0",
+  "author": "XppaiCyber",
+  "homepage_url": "https://github.com/XppaiCyberr/iMe-MDT-Audit",
   "description": "Read-only audit tool for iMe MDT: extract Title, Date, IC, LSSD/LSPD verification, and report completeness.",
   "icons": {
     "16": "icons/icon16.png",

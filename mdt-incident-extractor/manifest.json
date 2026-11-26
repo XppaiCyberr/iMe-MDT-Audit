@@ -2,9 +2,14 @@
   "manifest_version": 3,
   "name": "iMe MDT Audit",
   "version": "1.0.0",
-  "description": "Audit iMe MDT incidents: extract Title, Date, IC, LSSD/LSPD verification, and report completeness.",
+  "description": "Read-only audit tool for iMe MDT: extract Title, Date, IC, LSSD/LSPD verification, and report completeness.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": [
-    "tabs",
     "scripting",
     "storage"
   ],
@@ -16,6 +21,12 @@
   },
   "action": {
     "default_title": "iMe MDT Audit",
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
   }
 }

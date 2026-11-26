@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 8px;
+  background: #0a0a0a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+button {
+  width: 180px;
+  padding: 9px 12px;
+  background: #fafafa;
+  color: #0a0a0a;
+  border: 1px solid #fafafa;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  display: block;
+}
+
+button:hover {
+  background: #e0e0e0;
+  border-color: #e0e0e0;
+}

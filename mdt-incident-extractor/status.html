@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Status — iMe MDT Audit</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="toolbar">
+      <a class="btn nav-link" href="app.html">&larr; Audit</a>
+      <div class="brand">STATUS</div>
+
+      <input id="jumpInput" class="search-input search-compact" type="text" placeholder="Find #ID, title, IC..." autocomplete="off" />
+
+      <div class="dept-filters" id="statusFilters">
+        <button class="filter-btn active" data-filter="ALL" type="button">ALL</button>
+        <button class="filter-btn f-saspr" data-filter="COMPLETE" type="button">COMPLETE</button>
+        <button class="filter-btn f-lssd" data-filter="ISSUES" type="button">ISSUES</button>
+        <button class="filter-btn f-issues" data-filter="FAILED" type="button">FAILED</button>
+        <button class="filter-btn" data-filter="GAPS" type="button">GAPS</button>
+      </div>
+
+      <div class="spacer"></div>
+
+      <span id="liveStatus" class="mono muted">Idle</span>
+      <button id="stopBtn" class="btn" disabled type="button">Stop</button>
+      <a class="btn nav-link" href="deputies.html">Roster</a>
+    </header>
+
+    <div class="progress-track">
+      <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+    </div>
+
+    <main class="status-main">
+      <section class="coverage-card" id="coverageSummary"></section>
+
+      <section class="ranges-panel" id="rangesPanel"></section>
+
+      <section class="id-list-card">
+        <div class="id-list-head">
+          <span id="listTitle" class="mono">INCIDENT IDs</span>
+          <span class="muted mono">Click Complete/Issues to open MDT &middot; Click Gap/Failed to scan</span>
+        </div>
+        <div class="id-chip-grid" id="idGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span><strong>iMe MDT Audit</strong> &middot; XppaiCyber</span>
+      <div class="footer-links">
+        <a href="https://github.com/XppaiCyberr" target="_blank" rel="noopener">github.com/XppaiCyberr</a>
+        <span class="dot">&middot;</span>
+        <a class="link-bagibagi" href="https://bagibagi.co/xppaicyberr" target="_blank" rel="noopener">bagibagi.co/xppaicyberr</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="status.js"></script>
+</body>
+</html>

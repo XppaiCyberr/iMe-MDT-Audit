@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "iMe MDT Audit",
+  "version": "1.0.0",
+  "description": "Audit iMe MDT incidents: extract Title, Date, IC, LSSD/LSPD verification, and report completeness.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mdt.imeroleplay.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "iMe MDT Audit",
+    "default_popup": "popup.html"
+  }
+}

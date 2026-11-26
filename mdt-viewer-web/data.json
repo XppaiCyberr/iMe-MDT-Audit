@@ -1,0 +1,3418 @@
+{
+  "updatedAt": "2026-11-25T08:41:38.800Z",
+  "range": "20800 - 20899",
+  "results": [
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "Officers and State Troopers responded to reports of suspected illegal narcotics ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(7)05. Criminal Possession of a Firearm [Class 3]",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#71320 Niko Stanley",
+      "date": "25/11/2026",
+      "id": 20800,
+      "status": "OK",
+      "title": "LSPDxLSSD REPORT | Brandishing Narcotic changing to 71 | 25/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20800"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Goma St",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Saya Benji N Sylvester [72003] Melakukan Patroli di daerah municipal , saat seda",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(4)35. Minor Possession of illegal money",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Menolak untuk di berhentikan Dan lari dari kejaran",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Terdapat di sekitaran last Report warga tentang drug selling",
+          "state": "OK"
+        }
+      },
+      "commander": "#72003 Benji N Sylvester",
+      "date": "21/11/2026",
+      "id": 20801,
+      "status": "OK",
+      "title": "LSPD Report Resisting Arres at Goma St",
+      "url": "https://mdt.imeroleplay.com/incident/20801"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "at Lindsay Circus",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Officer mendapatkan laporan dispatch telah terjadi drugs selling at Lindsay Circ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "Drugs Selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Haruto K Shironomi processed by 71319 Julian Wayne",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pelaku Brandishing drug",
+          "state": "OK"
+        }
+      },
+      "commander": "#121 Michael Anderson",
+      "date": "21/11/2026",
+      "id": 20802,
+      "status": "OK",
+      "title": "SASP/LSPD REPORT | DRUGS SELLING AT LINDSAY CIRCUS | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20802"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Innocence Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada pukul 11.25 petugas menerima laporan mengenai dugaan aktivitas penjualan na",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setelah officer tiba di lokasi terdapat 1 orang sedang transaksi narcotics. Sete",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Masde Balin processed by 71319 Julian Wayne",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Laporan Dispatch adanya Drugs Selling di Innocence Blvd.",
+          "state": "OK"
+        }
+      },
+      "commander": "#71103 Liam A McCartney",
+      "date": "21/11/2026",
+      "id": 20803,
+      "status": "OK",
+      "title": "SASP/LSPD REPORT | DRUGS SELLING AT INNOCENCE BLVD | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20803"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Riverfront",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 21, 2026, I, Deputy Boy, was patrolling the Paleto area when I recei",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "When instructed to surrender, the suspect refused to comply with verbal commands",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Philander Hette - Processed by #62032 Mat Anee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "On November 21, 2026, Deputy Boy received a dispatch report regarding suspected ",
+          "state": "OK"
+        }
+      },
+      "commander": "#62049 Siah Boy",
+      "date": "21/11/2026",
+      "id": 20804,
+      "status": "OK",
+      "title": "LSSD Report | Drugs Selling at Riverfront | 21 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20804"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Redzone Hangarway",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada pukul 11.55 petugas menerima laporan mengenai dugaan aktivitas penjualan na",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setelah officer tiba di lokasi terdapat 1 orang sedang transaksi narcotics. Sete",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "XJ ALMI - Processed by #60024 Deputy Mark Clifton",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Laporan Dispatch adanya Drugs Selling di Red Zone Hangar Way",
+          "state": "OK"
+        }
+      },
+      "commander": "#71103 Liam A McCartney",
+      "date": "21/11/2026",
+      "id": 20805,
+      "status": "OK",
+      "title": "LSPD Report | Drugs Selling at Red Zone Hangar way | 21 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20805"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "21/11/2026",
+      "id": 20806,
+      "status": "OK",
+      "title": "LSPD / LSSD REPORT | DRUGS SELLING at West Eclipse Blvd | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20806"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "at sandy shores to Grapeseed",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 21 November 2026, petugas menerima laporan adanya aktivitas Vehicle",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.10 Possession Of Stolen Goods",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Petugas melakukan pengejaran terhadap suspect yang diduga melakukan pencurian ke",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "RichBo W by 62049 Siah Boy",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas menerima laporan terkait adanya aktivitas Vehicle Boosting di wilayah Sa",
+          "state": "OK"
+        }
+      },
+      "commander": "#62034 Santos Blackcrown",
+      "date": "21/11/2026",
+      "id": 20807,
+      "status": "OK",
+      "title": "LSSD Report | Vehicle Boosting at Grapeseed | 21 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20807"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "AT STRAWBERRY AVE",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada jam 13.00 Officer mendapat laporan telah terjadi pencurian di LAUNDRO MART ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "terlihat 3 orang berkostum alien menodongkan 3 orang hostage. suspect membawa 3 ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Sazor Tree - Processed by #62032 Mat Anee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada jam 13.00 Officer mendapat laporan telah terjadi pencurian di LAUNDRO MART ",
+          "state": "OK"
+        }
+      },
+      "commander": "71321 Riz Strife",
+      "date": "21/11/2026",
+      "id": 20808,
+      "status": "OK",
+      "title": "LSSD/LSPD/SASP REPORT | LAUNDRO MART AT STRAWBERRY AVE | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20808"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "at Paleto Bank",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 21 November 2026, petugas menerima laporan adanya tindak pidana Ban",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Berdasarkan hasil negosiasi, suspect meminta agar situasi dilanjutkan dengan ske",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada tanggal 21 November 2026, petugas menerima laporan terkait adanya tindak pi",
+          "state": "OK"
+        }
+      },
+      "commander": "#62034 Santos Blackcrown (ic), #60017 Capt.Briggs (Tactical IC)",
+      "date": "21/11/2026",
+      "id": 20809,
+      "status": "OK",
+      "title": "SASP/LSSD/LSPD REPORT | 90 PALETO BANK BARRICADE SITUASION AT PALETO",
+      "url": "https://mdt.imeroleplay.com/incident/20809"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Portola Dr",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Robbery",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "adanya laporan perampokan vangelico",
+          "state": "OK"
+        }
+      },
+      "commander": "#71320 Niko Stanley",
+      "date": "21/11/2026",
+      "id": 20810,
+      "status": "OK",
+      "title": "LSSD/LSPD/SASP REPORT | VENGELICO ROBBERY AT PORTOLA | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20810"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Riverfront Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 21, 2026, I, Deputy Mat Anee, was patrolling the county area when I ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "After a twelve-minute follow, two suspects on the motorcycle surrendered to law ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Bara Mayumi - Processed by #62032 Mat Anee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "On November 21, 2026, Deputy Mat Anee received a dispatch call reporting suspect",
+          "state": "OK"
+        }
+      },
+      "commander": "#62032 Mat Anee",
+      "date": "21/11/2026",
+      "id": 20811,
+      "status": "OK",
+      "title": "LSSD Report | Brandishing Dirty Money  | 21 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20811"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "REDZONE at SandyShores",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada 21 November 2026 pukul 15:05, saya, Unit 62-MILES-050, sedang melaksanakan ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Pelaku menolak mematuhi perintah resmi untuk berhenti dan berupaya melarikan dir",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "PROCESSED BY 71103 LIAM A MCCARTNEY",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 21 November 2026 pukul 15:05, Unit 62-MILES-050 menerima laporan dispatch m",
+          "state": "OK"
+        }
+      },
+      "commander": "#62050 Alex Wiliam",
+      "date": "21/11/2026",
+      "id": 20812,
+      "status": "OK",
+      "title": "LSSD REPORT | REDZONE at SandyShores | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20812"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "AT RIVERFRONT AVE",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 21 November 2026, petugas menerima laporan adanya aktivitas Drug Se",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setibanya di lokasi, petugas mendapati secara langsung seorang laki-laki dan seo",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Ellowyn Corvin - Processed by #X62034 Santos Blackcrown",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas menerima laporan terkait aktivitas Drug Selling di Riverfront Ave. Berda",
+          "state": "OK"
+        }
+      },
+      "commander": "#62034 Santos Blackcrown",
+      "date": "21/11/2026",
+      "id": 20813,
+      "status": "OK",
+      "title": "LSSD REPORT | DRUGS SELLING AT RIVERFRONT AVE",
+      "url": "https://mdt.imeroleplay.com/incident/20813"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "at paleto bank",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 21 November 2026, petugas menerima laporan adanya aksi perampokan d",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.12 Grand Larceny Federal Banks ( PACIFIC BANK ROBBERY , COUNTY AND MAZE BANK _",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Berdasarkan hasil pengamatan di lokasi dan keterlibatan para suspect dalam aksi ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Booby D'Morgan - Processed by #61013 Jonathan Hawkins",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas menerima laporan adanya aksi perampokan di Paleto Bank. Setibanya di lok",
+          "state": "OK"
+        }
+      },
+      "commander": "#62034 Santos Blackcrown (IC), #62001 Ethan Morries (SECOND IC)",
+      "date": "21/11/2026",
+      "id": 20814,
+      "status": "OK",
+      "title": "LSSD/LSPD REPORT | 90 BLAINE COUNTY PALETO BANK AT PALETO",
+      "url": "https://mdt.imeroleplay.com/incident/20814"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Clinton Ave - Ammarillo Vista",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada saat unit patroli sedang melakukan observasi di sekitar Clinton Avenue, pet",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(1)32. Aggravated battery to government employee",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Laporan warga atas drug selling",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Yale Maxwell- Processed by #71103 Liam A McCartney",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Brandishing class 3 dan narcotics",
+          "state": "OK"
+        }
+      },
+      "commander": "#60017 Capt.Briggs (first responders), IC : 72208 Aidan Strange",
+      "date": "21/11/2026",
+      "id": 20815,
+      "status": "OK",
+      "title": "LSPD Report / Brandishing Narcotics at Clinton Avn Changing to Shoot on officer / 21-11-2026",
+      "url": "https://mdt.imeroleplay.com/incident/20815"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Clinton Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 21, 2026, Officer Azerion D Golden, while conducting patrol, receive",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Upon arrival at Clinton Avenue, Officer Azerion D Golden observed an individual ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Officers received a report regarding suspected narcotics sales taking place in t",
+          "state": "OK"
+        }
+      },
+      "commander": "#72312 Azerion D Golden",
+      "date": "21/11/2026",
+      "id": 20816,
+      "status": "OK",
+      "title": "LSPD REPORT | DRUGS SELLING AT Clinton Avenue | 20816",
+      "url": "https://mdt.imeroleplay.com/incident/20816"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Popular Street",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 21, 2026, officers were 10-8 when they received a report regarding s",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Upon arrival, officers observed an individual without a shirt, operating a Vespa",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Sazor Tree - Processed by 71324 Sugeng Laksana",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Officers received a report regarding suspected narcotics sales taking place at P",
+          "state": "OK"
+        }
+      },
+      "commander": "#72312 Azerion D Golden",
+      "date": "21/11/2026",
+      "id": 20817,
+      "status": "OK",
+      "title": "LSPD REPORT | DRUGS SELLING AT POPULAR STREET | 20817",
+      "url": "https://mdt.imeroleplay.com/incident/20817"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Strawberry Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Untuk memastikan keselamatan sandera, negosiasi segera dilakukan oleh #7040 Zape",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setibanya di lokasi, Unit 72 HENRRY 203 – Felix J. Villanueva dan Gala Gelassen ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Claudya Castora processed by #72202 Boim Cantona",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada tanggal 21 November 2026, pihak kepolisian menerima laporan melalui dispatc",
+          "state": "OK"
+        }
+      },
+      "commander": "#72203 Gala Gelassen",
+      "date": "21/11/2026",
+      "id": 20818,
+      "status": "OK",
+      "title": "LSPD Report | Major Property Cash Exchange at Strawberry Avenue | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20818"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Grapeseed",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada 21 November 2026 pukul 21:06, saya, Unit 62-MILES-050, menerima panggilan d",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(3)31. Importation or Exportation of Stolen and Uncustomed Vehicle",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Pelaku mengendarai mobil LGA PDAM berwarna biru-putih dengan plat 03bmd318 yang ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Oland Gavis - Processed by #62101 Hanzo Tampol",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 21 November 2026 pukul 21:06, Unit 62-MILES-050 menerima laporan dispatch m",
+          "state": "OK"
+        }
+      },
+      "commander": "#62050 Alex Wiliam",
+      "date": "21/11/2026",
+      "id": 20819,
+      "status": "OK",
+      "title": "LSSD Report | Vehicle Boosting at Grapeseed | 21 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20819"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Grapeseed - Sandy Shores",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Saat saya melakukan patroli di daerah Sandy Shores saya mendapatkan laporan dari",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "terdapat 1 Suspect menggunakan baju putih dan 1 mobil curian seperti evo bewarna",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Pazuzu im - Processed by #61011 BEN W CLAUSIUS",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Saat saya melakukan patroli di daerah Sandy Shores saya mendapatkan laporan dari",
+          "state": "OK"
+        }
+      },
+      "commander": "#61045 Orlen Elmilo",
+      "date": "21/11/2026",
+      "id": 20820,
+      "status": "OK",
+      "title": "LSSD REPORT | VEHICLE BOOSTING AT SANDY SHORES | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20820"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Juniper",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "POV First Responder ( MILE-01 Munchauzen Gale Ibrahim )",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(1)32. Aggravated battery to government employee",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setelah suspect berhenti di area parkiran Juniper, unit meminta bantuan backup u",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Justin Jeremy - Processed by #62015 ano snow",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Saat melaksanakan patroli rutin, unit Sheriff menemukan seorang suspect yang men",
+          "state": "OK"
+        }
+      },
+      "commander": "#6001 M Gale I ( First Respond), #62001 Ethan M ( 1st Ic), #6004 Akbar K (2nd Ic)",
+      "date": "21/11/2026",
+      "id": 20821,
+      "status": "OK",
+      "title": "LSSD REPORT | Brandishing Narcotics at Juniper Ave changing to Shoot fire to Officer",
+      "url": "https://mdt.imeroleplay.com/incident/20821"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Strawberry Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "clean pursuit 13 menit",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Deka Vanjoan - Processed by #72203 Gala Gelassen",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#71212 Jun De C",
+      "date": "21/11/2026",
+      "id": 20822,
+      "status": "OK",
+      "title": "LSPD REPORT | GRAND LARCENY MAJOR PROPERTY LAUNDROMART | STRAWBERRY AVENUE",
+      "url": "https://mdt.imeroleplay.com/incident/20822"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "POV Tac-2 (Aaron Zayn)",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "nacht O Niel - Processed by #7040 Zaper Quinn Villanueva",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "21/11/2026",
+      "id": 20823,
+      "status": "OK",
+      "title": "LSPD x LSSD REPORT | Hostage situation at Pasific Bank | 21/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20823"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Mirrorpark Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Situasi terjadi di kawasan Mirror Park, Hood OPJ, ketika sejumlah officer berusa",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Penembakan terhadap Officer",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Valde Luciano - Processed by #7040 Zaper Quinn Villanueva",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Shoot fire di Hood OPJ",
+          "state": "OK"
+        }
+      },
+      "commander": "#71101 Gogon Riverra",
+      "date": "22/11/2026",
+      "id": 20824,
+      "status": "OK",
+      "title": "LSPD REPORT | SHOOT FIRED TO OFFICER AT DIAMOND CASINO",
+      "url": "https://mdt.imeroleplay.com/incident/20824"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Paleto Blv",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Robbery bank paleto terdapat 2 mobil dengan plate number JUN 6126 dan NOV 5621 t",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "Grand Larceny Federal Banks ( PACIFIC BANK ROBBERY , COUNTY AND MAZE BANK _",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Terdapat 2 Hostage dengan 3 suspect memegang senjata mini smg dan 2 kendaraan di",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "El Russel - Processed by #60024 Deputy Mark Clifton",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Mendapat notifikasi dispatch adanya perampokan ban paleto",
+          "state": "OK"
+        }
+      },
+      "commander": "#6000 Mefi Clayton Atmadja",
+      "date": "22/11/2026",
+      "id": 20825,
+      "status": "OK",
+      "title": "LSSD | PALETO ROBBERY | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20825"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "AT Orchardville ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Following the successful operation, the suspect Enami Asa was taken into police ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "During negotiations, the suspects initially requested 11 minutes of clean pursui",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Enami Asa - Processed by #62001 Ethan Morries",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "On 22/11/2026, the police department received a robbery alarm at BOBCAT Orchardv",
+          "state": "OK"
+        }
+      },
+      "commander": "ic : Librae G Claudius",
+      "date": "22/11/2026",
+      "id": 20826,
+      "status": "OK",
+      "title": "LSPD/LSSD REPORT | MAJOR PROPERTY BOBCAT AT Orchardville ave",
+      "url": "https://mdt.imeroleplay.com/incident/20826"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Adam's Apple Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 22 November 2026, saya, Ethan Morries, sedang melaksanakan patroli ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)04. Drug Smuggling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Pelaku menolak mematuhi tiga kali perintah lisan resmi untuk berhenti, yang memi",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Senzo o Wazamono - processed by #62035 Gibbson R",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 22 November 2026, Ethan Morries yang mengemudikan unit patroli 62 MILE 001 ",
+          "state": "OK"
+        }
+      },
+      "commander": "#72312 Azerion D Golden",
+      "date": "22/11/2026",
+      "id": 20827,
+      "status": "OK",
+      "title": "LSPDxLSSD REPORT | brandishing narcotics at adam apple blvd",
+      "url": "https://mdt.imeroleplay.com/incident/20827"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Eclipse Blvd.",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On 22/11/2026, unit 71-Henry-312 Aaron Zayn responded to a report and visual obs",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "When officers attempted to initiate a traffic stop, the suspect refused to compl",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Andrian 4 you - Processed by #62001 Ethan Morries",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Units observed a suspect engaging in suspicious behavior consistent with drug se",
+          "state": "OK"
+        }
+      },
+      "commander": "(IC) Aaron Zayn",
+      "date": "22/11/2026",
+      "id": 20828,
+      "status": "OK",
+      "title": "LSPD/LSSD REPORT | Drugs Selling at Eclipse Blvd 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20828"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Clinton Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Saya Benji N Sylvester [72003] melakukan patroli di sekitaran north , saya menda",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Brandishing Narcotic and Resisting Arrest",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Jeppe Pavel - Processed by #72003 Benji N Sylvester",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Laporan adanya drug selling di sekitar hood RSG",
+          "state": "OK"
+        }
+      },
+      "commander": "#72003 Benji N Sylvester",
+      "date": "22/11/2026",
+      "id": 20829,
+      "status": "OK",
+      "title": "LSPD REPORT | Brandishing Narcotics At Clinton Ave | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20829"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Palomino Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada pukul 10:30, petugas mendapati adanya aktivitas penjualan narkotika di wila",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Saat petugas melakukan penindakan, suspect berusaha melarikan diri sehingga dila",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Bimbim Crowley - Processed by 71410 Jayden park",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas menerima informasi adanya aktivitas penjualan narkotika di wilayah Palom",
+          "state": "OK"
+        }
+      },
+      "commander": "71410 Jayden Park",
+      "date": "22/11/2026",
+      "id": 20830,
+      "status": "OK",
+      "title": "LSPD/LSSD REPORT | DRUG SELLING AT POLAMINO AVE | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20830"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "San Andreas Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada pukul 10:55, petugas mendapati aktivitas penjualan narkotika di sekitar San",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Saat petugas melakukan pendekatan, kedua suspect melarikan diri menggunakan kend",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Wawa Joy - Processed by #62032 Mat Anee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada pukul 10:55, petugas mendapati aktivitas penjualan narkotika di sekitar San",
+          "state": "OK"
+        }
+      },
+      "commander": "#71319 Julian Wayne",
+      "date": "22/11/2026",
+      "id": 20831,
+      "status": "OK",
+      "title": "LSPD Report | Drug Sale at San Andreas Avenue | 20831",
+      "url": "https://mdt.imeroleplay.com/incident/20831"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "22/11/2026",
+      "id": 20832,
+      "status": "OK",
+      "title": "SASP REPORT | PESSESION SCHEDULLE II | TRASHMASTER JOB",
+      "url": "https://mdt.imeroleplay.com/incident/20832"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Popular Street",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Popular Street",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Saat petugas mendatangi lokasi, suspect berusaha melarikan diri sehingga dilakuk",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Hydro Justro - Processed by 71410 jayden Park",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Popular Street",
+          "state": "OK"
+        }
+      },
+      "commander": "71410 Jayden Park",
+      "date": "22/11/2026",
+      "id": 20833,
+      "status": "OK",
+      "title": "LSPD Report | Drug Selling at Popular Street",
+      "url": "https://mdt.imeroleplay.com/incident/20833"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Shandy Shores",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 22 November 2026, saya, Deputy Baim Mindset, sedang melaksanakan tu",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(3)31. Importation or Exportation of Stolen and Uncustomed Vehicle",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setelah berhasil mengidentifikasi tersangka di sekitar Paleto Bank, Deputy Baim ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Ryuken Violen - Processed by #62032 Mat Anee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 22 November 2026, Deputy Baim Mindset menerima panggilan dispatch mengenai ",
+          "state": "OK"
+        }
+      },
+      "commander": "#62046 Baim Mindset",
+      "date": "22/11/2026",
+      "id": 20834,
+      "status": "OK",
+      "title": "LSSD REPORT | VEHICLE BOOSTING AT SANDY SHORES 22//11//2026",
+      "url": "https://mdt.imeroleplay.com/incident/20834"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Redzone Roxwoo",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Penindakan dimulai pada pukul 11:40 dan berlangsung hingga pukul 11:50. Suspect ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Fiel Eugenioides - Processed by #72203 Gala Gelassen",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Redzone Roxwoo",
+          "state": "OK"
+        }
+      },
+      "commander": "IC Sugeng Laksana",
+      "date": "22/11/2026",
+      "id": 20835,
+      "status": "OK",
+      "title": "LSPD Report | Drug Sale at Roxwood Redzone | 20835",
+      "url": "https://mdt.imeroleplay.com/incident/20835"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "JUNIPER",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada 03 November 2026 pukul 12:10, saya, Unit EAGLE-205, menerima laporan dispat",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)04. Drug Smuggling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Pelaku menolak mematuhi perintah resmi untuk berhenti dan berupaya melarikan dir",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Rachel Cara - Processed by #7040 Zaper Quinn Villanueva",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 03 November 2026 pukul 12:10, Unit EAGLE-205 menerima laporan dari pelapor ",
+          "state": "OK"
+        }
+      },
+      "commander": "#62050 Alex Wiliam",
+      "date": "22/11/2026",
+      "id": 20836,
+      "status": "OK",
+      "title": "LSSD-LSPD REPORT | BRANDISHING NARCOTIC AT JUNIPER | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20836"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Strawberry Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada saat kejadian, Incident Commander 71409 Bro Jhue menerima laporan dugaan pe",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Ketiga suspek Ajik Manggala, Jhoseph Short, dan SATT Phaolins melarikan diri dar",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "SATT Phaolins - Processed by #72203 Gala Gelassen",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Panggilan dispatch melaporkan adanya dugaan tindak pidana perampokan (robbery) y",
+          "state": "OK"
+        }
+      },
+      "commander": "71-ADAM 409 Bro Jhue",
+      "date": "22/11/2026",
+      "id": 20837,
+      "status": "OK",
+      "title": "LSPD REPORT | GRAND LARCENY MAJOR PROPERTY LAUNDROMART | STRAWBERRY AVENUE  | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20837"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Rockfod Drive",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Rockford Drive",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)01. Felony Possession of Schedule I",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Saat petugas mendatangi lokasi, suspect berusaha melarikan diri sehingga dilakuk",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Halom Kane - Processed by 71410 Jayden Park",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Rockford Drive",
+          "state": "OK"
+        }
+      },
+      "commander": "71410 Jayden Park",
+      "date": "22/11/2026",
+      "id": 20838,
+      "status": "OK",
+      "title": "LSPD REPORT | Drugs Selling At South Rockford Drive | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20838"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "Pada pukul 12:30, unit menemukan seorang suspect yang diduga melakukan aktivitas",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(4)35. Minor Possession of illegal money",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Suspect berusaha melarikan diri ketika ditemukan oleh petugas sehingga dilakukan",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Rahul Prakash - Processed by #62046 Baim Mindset",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada pukul 12:30, unit menemukan seorang suspect yang diduga melakukan aktivitas",
+          "state": "OK"
+        }
+      },
+      "commander": "IC 71324 Sugeng Laksana",
+      "date": "22/11/2026",
+      "id": 20839,
+      "status": "OK",
+      "title": "LSSD-LSPD REPORT | DRUG SELLING Riverfront av | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20839"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Paleto Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "At approximately 12:50, Deputies responded to a reported Paleto Bank Heist on Pa",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.12 Grand Larceny Federal Banks ( PACIFIC BANK ROBBERY , COUNTY AND MAZE BANK",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "After Units arrived on scene, we found active hostaging situation with 3 Hostage",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "We got a report on Paleto Bank Heist from the Dispatcher",
+          "state": "OK"
+        }
+      },
+      "commander": "#6008 Zeiss Von Bayern",
+      "date": "22/11/2026",
+      "id": 20840,
+      "status": "OK",
+      "title": "LSSD REPORT | PALETO BANK at Paleto Blvd | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20840"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Davis Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 22/11/2026 jam 14.26 saat saya sedang melaksanakan patroli di area ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(3)27. Accessory to Robbery",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Petugas melakukan pengejaran terhadap kendaraan yang dilaporkan terlibat dalam p",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Udin Pencot - Processed by #61013 Jonathan Hawkins",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas menerima laporan terkait dugaan perampokan kendaraan di area Davis Ave. ",
+          "state": "OK"
+        }
+      },
+      "commander": "#61013 Jonathan Hawkins",
+      "date": "22/11/2026",
+      "id": 20841,
+      "status": "OK",
+      "title": "LSSDxLSPD REPORT | VEHICLE BOOSTING AT SANDY SHORES 22//11//2026",
+      "url": "https://mdt.imeroleplay.com/incident/20841"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Strawberry Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Russ el - Processed by Sugeng Laksana 71324",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Aaron Zayn",
+      "date": "22/11/2026",
+      "id": 20842,
+      "status": "OK",
+      "title": "LSPD  | LAUNDROMART ROBBERY AT STRAWBERRY AVE | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20842"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "AT SANDY SHORES",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 22 November 2026, petugas menerima laporan adanya aktivitas Vehicle",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Petugas melakukan pengejaran terhadap suspect yang diduga telah mencuri kendaraa",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Max Fernandes - Processed by #62032 Mat Anee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas menerima laporan terkait adanya aktivitas Vehicle Boosting di wilayah Sa",
+          "state": "OK"
+        }
+      },
+      "commander": "#62034 Santos Blackcrown",
+      "date": "22/11/2026",
+      "id": 20843,
+      "status": "OK",
+      "title": "LSSD REPORT | VEHICLE BOOSTING AT SANDY SHORES",
+      "url": "https://mdt.imeroleplay.com/incident/20843"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "3.12 Grand Larceny Federal Banks ( PACIFIC BANK ROBBERY , COUNTY AND MAZE BANK _",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Enami Asa - Processed by #71212 Jun De Constine",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#72305 Bella B Velmoraine, #7070 UCUP MELETUP, #7040 Zaper Quinn Villanueva",
+      "date": "22/11/2026",
+      "id": 20844,
+      "status": "OK",
+      "title": "SASP/LSSD/LSPD REPORT | GRAND LARCENY FEDERAL BANK PACIFIC AT VINEWOOD BOULEVARD | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20844"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Portola Dr",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Karena ada hostaging Officer Boaz kita hanya securing hostage",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Terdapat 1 Hostage dengan 3 suspect dan 1 mobil evo dakar",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Panggilan Dispatch adanya perampokan vangelico di Portola Dr",
+          "state": "OK"
+        }
+      },
+      "commander": "#61031 Han Gallagher",
+      "date": "22/11/2026",
+      "id": 20845,
+      "status": "OK",
+      "title": "LSSD | Robbery of Vangelico Property | PORTOLA  Dr | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20845"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "RIVERFRONT AVE",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 22, 2026, I, Deputy Mat Anee, along with Ryeo Sophia Petrikov and Ry",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(4)35. Minor Possession of illegal money",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "The suspect refused to comply with lawful orders to stop, initiating a vehicle p",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "GADYOX BIJI - Processed by 62034 Santos Blackcrown",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "On November 22, 2026, while patrolling, Deputy Mat Anee, Ryeo Sophia Petrikov, a",
+          "state": "OK"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "22/11/2026",
+      "id": 20846,
+      "status": "OK",
+      "title": "LSSD REPORT | DRUG SELLING | RIVERFRONT AVE",
+      "url": "https://mdt.imeroleplay.com/incident/20846"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "22/11/2026",
+      "id": 20847,
+      "status": "OK",
+      "title": "LSSD/LSPD || KIDNAPPING HIGH COMENT At MUNICIPLE AREA ||",
+      "url": "https://mdt.imeroleplay.com/incident/20847"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Eclipse Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pengejaran berlangsung selama kurang lebih 7 menit hingga akhirnya kendaraan sus",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Unit 72 MARRY 203 melaporkan bahwa terlihat seorang perempuan yang diduga sedang",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada tanggal 22 November 2026, unit 72 MARRY 203 yang terdiri dari Gala Gelassen",
+          "state": "OK"
+        }
+      },
+      "commander": "#72320 John Winstonfield",
+      "date": "22/11/2026",
+      "id": 20848,
+      "status": "OK",
+      "title": "LSPD REPORT | Brandishing Narcotic at Eclipse Blvd 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20848"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Juniper Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 22 November 2026, saya, Petugas Ethan Morries (Unit 62 MILE 001), s",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Tersangka menolak mematuhi perintah awal dan berupaya melarikan diri dari lokasi",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "jeixy alexander - Processed by #62200 Alexio Martin",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 21 November 2026, Petugas Ethan Morries (Unit 62 MILE 001) menerima laporan",
+          "state": "OK"
+        }
+      },
+      "commander": "#62001 Ethan Morries",
+      "date": "22/11/2026",
+      "id": 20849,
+      "status": "OK",
+      "title": "LSSD REPORT | Brandishing Narcotics at Juniper Ave",
+      "url": "https://mdt.imeroleplay.com/incident/20849"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Capital Boulevard",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "saat officer patrol di municipal terdapat laporan warga bahwa terjadi penjualan ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Alex Rombeng - Processed by #72203 Gala Gelassen",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#71212 Jun De C",
+      "date": "22/11/2026",
+      "id": 20850,
+      "status": "OK",
+      "title": "LSPD REPORT | Resisting Arrest | Capital Boulevard",
+      "url": "https://mdt.imeroleplay.com/incident/20850"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Riverfront Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 22 November 2026, saya, Ethan Morries, sedang melaksanakan patroli ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)04. Drug Smuggling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Kedua tersangka berupaya melarikan diri dari penegak hukum setelah diberikan per",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Zea Unggrrr - Processed by #61030 Daniel Morales",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 22 November 2026, Ethan Morries yang mengendarai unit 62 MILE 001 menerima ",
+          "state": "OK"
+        }
+      },
+      "commander": "#62001 Ethan Morries",
+      "date": "22/11/2026",
+      "id": 20851,
+      "status": "OK",
+      "title": "LSSD REPORT | DRUG SELLING AT RIVERFRONT AVENUE | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20851"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Axio Debellucci - Processed by #71405 Made Wookiee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#71405 Made Wookiee, #71304 Tennq G Mccoy",
+      "date": "22/11/2026",
+      "id": 20852,
+      "status": "OK",
+      "title": "LSPD REPORT | DRUG SELLING ECLIPSE BLVD | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20852"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Paleto Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Terdapat 4 Hostages dan 6 Suspect dengan 3 kendaraan RH6 dan 2 diantaranya mengg",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Daniel Laxera - Processed by #72333 Rei Storm",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Terdapat Notifikasi Dispatch adanya perampokan Paleto Bank di Paleto Blvd",
+          "state": "OK"
+        }
+      },
+      "commander": "#6000 SHERIFF MEFI PALING KEREN",
+      "date": "22/11/2026",
+      "id": 20853,
+      "status": "OK",
+      "title": "LSSD/LSPD REPORT | 90 BLAINE COUNTY PALETO BANK AT PALETO |22/11/26",
+      "url": "https://mdt.imeroleplay.com/incident/20853"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "22/11/2026",
+      "id": 20854,
+      "status": "OK",
+      "title": "LSPD REPORT | 90 LAUNDROMART at Strawberry Avenue | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20854"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "grapessed union road",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 22 November 2026, SOB melakukan patroli di beberapa lokasi yang did",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Setelah menemukan suspect di lokasi, kami langsung melakukan cuffing dan membaca",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Ken Z Void - Processed by JUN",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada tanggal 22 November 2026, SOB melakukan patroli di beberapa lokasi yang did",
+          "state": "OK"
+        }
+      },
+      "commander": "KESHI REVERIVE, YUNA MIKARI",
+      "date": "22/11/2026",
+      "id": 20855,
+      "status": "OK",
+      "title": "SOB OPERATION | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20855"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Binco Alta PD",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Saya officer Datuak Chaniago sedang berada di parkiran binco Alta setelah melaku",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(1)32. Aggravated battery to government employee",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "sekelompok orang tersebut bilang ingin membalaskan dendam kepada police dan menu",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Saya Officer Datuak Chaniago sedang berada di parkiran binco setelah membeli ves",
+          "state": "OK"
+        }
+      },
+      "commander": "#7005 Datuak Chaniago",
+      "date": "22/11/2026",
+      "id": 20856,
+      "status": "OK",
+      "title": "LSPD REPORT | Battery on a Goverment Employee at Binco Alta | 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20856"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Paleto Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 23 November 2026, pukul 23:45 GMT+7, saya, Unit EAGLE-205, menerima",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Para pelaku melakukan tindak pidana perampokan dan penyanderaan dengan menahan t",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Ammar Kutaragi - Processed by #61013 Jonathan Hawkins",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 23 November 2026, pukul 23:45 GMT+7, Unit EAGLE-205 menerima laporan dispat",
+          "state": "OK"
+        }
+      },
+      "commander": "#Alex Wiliam, #61013 Jonathan Hawkins - 2nd IC",
+      "date": "22/11/2026",
+      "id": 20857,
+      "status": "OK",
+      "title": "LSSD Report | Paleto Bank Heist at Paleto Blvd 22/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20857"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Alta",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "officer sedang berada didepan alta HQ tiba2 terdengar tembakan dari kendaraan Su",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(1)32. Aggravated battery to government employee",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Penembakan terhadap Officer",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Verlon Clausius - Processed by #62001 Ethan Morries",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "tembakan dari seseorang",
+          "state": "OK"
+        }
+      },
+      "commander": "#71101 Gogon Riverra",
+      "date": "23/11/2026",
+      "id": 20858,
+      "status": "OK",
+      "title": "LSPD REPORT | SHOOT FIRE TO OFFICER   23/11/2026 #20858",
+      "url": "https://mdt.imeroleplay.com/incident/20858"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "PALETO BAY",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 23 November 2026, pukul 01.00, petugas menerima laporan terkait Pal",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "probableCause": {
+          "sample": "Dasar penanganan bermula dari laporan Paleto Bank Robbery yang diterima pada puk",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "reasonableSuspicion": {
+          "sample": "Laporan Paleto Bank Robbery menjadi dasar awal bagi petugas untuk merespons dan ",
+          "state": "OK"
+        }
+      },
+      "commander": "#61011 Ben White",
+      "date": "23/11/2026",
+      "id": 20859,
+      "status": "OK",
+      "title": "LSSD REPORT | #20859 | BLAINE COUNTY BANKS ROBBERY | 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20859"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "AT REDZONE ROXWOOD",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 23/11/2026, petugas menerima laporan adanya dugaan aktivitas drug s",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)05. Drug Trafficking (Court Verdict)",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Ketika petugas mencoba melakukan pemeriksaan dan pengamanan, suspect berusaha me",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Ateng Apati - Processed by #62034 Santos Blackcrown",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada tanggal 23/11/2026, petugas menerima laporan adanya dugaan aktivitas drug s",
+          "state": "OK"
+        }
+      },
+      "commander": "#62034 Santos Blackcrown",
+      "date": "23/11/2026",
+      "id": 20860,
+      "status": "OK",
+      "title": "LSSD REPORT |  | DRUGS SELLING AT REDZONE  RIVERFRONT AVE 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20860"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Rorckford Dr",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "While conducting patrol, officers discovered a hostage situation at Vangelico in",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(1)24. Hostages",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "The two suspects were found at the scene of a reported hostage situation at Vang",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Delvano Voss - Processed by #71311 Takahiro Sacchi",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "While conducting patrol, officers discovered a hostage situation at Vangelico in",
+          "state": "OK"
+        }
+      },
+      "commander": "#71315 Mike Banning",
+      "date": "23/11/2026",
+      "id": 20861,
+      "status": "OK",
+      "title": "LSPD REPORT | HOSTAGE AT VANGELICO PROPERTY | PORTOLA  DRIVE | 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20861"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Riverfront Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Riverfront Ave",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Saat petugas menemukan suspect, suspect berusaha melarikan diri sehingga dilakuk",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Tony Stark - Processed by #Niko Stanley",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas mendapati adanya aktivitas penjualan narkotika di wilayah Riverfront Ave",
+          "state": "OK"
+        }
+      },
+      "commander": "Ncep Surecep",
+      "date": "23/11/2026",
+      "id": 20862,
+      "status": "OK",
+      "title": "LSSD Report Brandishing narcotic at  River front Ave",
+      "url": "https://mdt.imeroleplay.com/incident/20862"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Alta Street",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#71320 Niko Stanley",
+      "date": "23/11/2026",
+      "id": 20863,
+      "status": "OK",
+      "title": "LSPD Report | Drug Sale at Alta Street | 20863",
+      "url": "https://mdt.imeroleplay.com/incident/20863"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "cougar avn",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Petugas mendapati adanya aktivitas brandishing narkotika di wilayah Cougar Avenu",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Saat petugas melakukan penindakan, suspect berusaha melarikan diri sehingga peng",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas mendapati adanya aktivitas brandishing narkotika di wilayah Cougar Avenu",
+          "state": "OK"
+        }
+      },
+      "commander": "#71103 liam a mccartney",
+      "date": "23/11/2026",
+      "id": 20864,
+      "status": "OK",
+      "title": "LSPD Report Brandishing narcotic at  Cougar Avn",
+      "url": "https://mdt.imeroleplay.com/incident/20864"
+    },
+    {
+      "approvedBySupervisor": false,
+      "checks": {
+        "location": {
+          "sample": "Baycity Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "When Unit Mary 70 and Mary 40 arrived at the scene, officers observed a female s",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(4)35. Minor Possession of illegal money",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Upon arrival at the scene, officers observed a female suspect wearing a mask eng",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Avenyx von Winterfeld- Processed by #7040 Zaper Quin Vilanueva",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Officers received a report from local civilians regarding suspected illegal acti",
+          "state": "OK"
+        }
+      },
+      "commander": "-",
+      "date": "23/11/2026",
+      "id": 20865,
+      "status": "OK",
+      "supervisorApproval": "",
+      "title": "20865|LSPD REPORT|DRUGS SELLING AT BAYCITY AVE|23/11/26",
+      "url": "https://mdt.imeroleplay.com/incident/20865"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Carnaval",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada pukul 12:25, petugas menerima notification terkait adanya insiden penembaka",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(4)09. First Degree Possession of illegal money ( Court Verdict )",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "GSR Positive",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Sakura Amamiya - Processed by #7040 Zaper Quinn Villanueva",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Shoot Fire",
+          "state": "OK"
+        }
+      },
+      "commander": "#71101 Gogon Rivera",
+      "date": "23/11/2026",
+      "id": 20866,
+      "status": "OK",
+      "title": "20866|LSPD REPORT|SHOOT FIRE AT CARNAVAL|23/11/26",
+      "url": "https://mdt.imeroleplay.com/incident/20866"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "juniper",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada 23 November 2026 pukul 12:50, saya, Unit 62-MILES-050, menerima panggilan d",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Pelaku menolak mematuhi perintah resmi untuk berhenti dan berupaya melarikan dir",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Heve Lascoste - Processed by #PROCESSED BY 71103 LIAM A MCCARTNEY",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 23 November 2026 pukul 12:50, Unit 62-MILES-050 menerima laporan dispatch m",
+          "state": "OK"
+        }
+      },
+      "commander": "#62050 Alex Wiliam",
+      "date": "23/11/2026",
+      "id": 20867,
+      "status": "OK",
+      "title": "LSSD Report Drugs Seling at Juniper | 23//11//2026",
+      "url": "https://mdt.imeroleplay.com/incident/20867"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 23 November 2026, saya selaku petugas yang bertugas menerima lapora",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Kedua tersangka melakukan tindak pidana perampokan dan penahanan sandera, serta ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Claudya Castora - Processed by #7040 Zaper Quinn Villanueva",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 23 November 2026, petugas menerima laporan dispatch mengenai tindak perampo",
+          "state": "OK"
+        }
+      },
+      "commander": "#72 Lincoln 305 Bella B Velmoraine, sec. ic #72 MARRY 203 Gala Gelassen",
+      "date": "23/11/2026",
+      "id": 20868,
+      "status": "OK",
+      "title": "MDT 20868 LSPD Report | Major Property Cash Exchange at Strawberry Avenue | 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20868"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Redzone SS",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 23 November 2026 pukul 13:22, saya, Unit 62-MILES-050, sedang melak",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Pelaku menolak mematuhi perintah resmi untuk berhenti dan berupaya melarikan dir",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Virgo Shalaman - Processed by #62017 Ncep Surecep",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 23 November 2026 pukul 13:22, Unit 62-MILES-050 menerima laporan dispatch m",
+          "state": "OK"
+        }
+      },
+      "commander": "#62050 Alex Wiliam",
+      "date": "23/11/2026",
+      "id": 20869,
+      "status": "OK",
+      "title": "LSSD Report Drugs Seling at Redzone SS | 23//11//2026",
+      "url": "https://mdt.imeroleplay.com/incident/20869"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Capital Blvd",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "While conducting routine patrol operations around Capital Boulevard, officers ob",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Selling Drugs",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Interaction to civilian",
+          "state": "OK"
+        }
+      },
+      "commander": "#60017 Capt.Briggs Blackthorn",
+      "date": "23/11/2026",
+      "id": 20870,
+      "status": "OK",
+      "title": "Drug Sellings Capital Blvd | 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20870"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "23/11/2026",
+      "id": 20871,
+      "status": "OK",
+      "title": "MDT #20871 LSPD Report Drugs Seling at Eclips Blvd | 23//11//2026",
+      "url": "https://mdt.imeroleplay.com/incident/20871"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Clinton Avenue - area Mega Mall",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Saat melaksanakan patroli di sekitar Clinton Avenue, petugas mendapati seorang i",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Berdasarkan hasil pengamatan di lokasi, petugas melakukan pemeriksaan lebih lanj",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Devon Price - Denji K Biscoff",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas mendapati seorang individu yang mengenakan jas berwarna merah sedang mel",
+          "state": "OK"
+        }
+      },
+      "commander": "#71103 LIAM A MCCARTNEY",
+      "date": "23/11/2026",
+      "id": 20872,
+      "status": "OK",
+      "title": "LSPD Report Drugs Seling at Clinton Avn | 23//11//2026",
+      "url": "https://mdt.imeroleplay.com/incident/20872"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Grape Seed",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 23, 2026, I, Deputy Mat Anee, was patrolling the county area when I ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(3)31. Importation or Exportation of Stolen and Uncustomed Vehicle",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "The suspect refused to comply with lawful orders to stop, resulting in a vehicle",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "RichBo W - Processed by #62034 Santos Blackcrown",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "While patrolling the county area, Deputy Mat Anee received a dispatch call repor",
+          "state": "OK"
+        }
+      },
+      "commander": "#62032 Mat Anee",
+      "date": "23/11/2026",
+      "id": 20873,
+      "status": "OK",
+      "title": "LSSD Report | Vehicle Boosting at GrapeSeed",
+      "url": "https://mdt.imeroleplay.com/incident/20873"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Portola Drv",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Hostaging di vangelico",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "hostaging",
+          "state": "OK"
+        }
+      },
+      "commander": "7016 Karim Herza",
+      "date": "23/11/2026",
+      "id": 20874,
+      "status": "OK",
+      "title": "SASP/LSPD/LSSD Report | Robbery Vangelico",
+      "url": "https://mdt.imeroleplay.com/incident/20874"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Cyper flats",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "While conducting patrol operations in a designated Red Zone area, officers obser",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Drugs sellings",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "in the red zone",
+          "state": "OK"
+        }
+      },
+      "commander": "#71320 Niko Stanley, #60017 (First Responders)",
+      "date": "23/11/2026",
+      "id": 20875,
+      "status": "OK",
+      "title": "Red zones Drugs selling| 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20875"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Blaine County Banks, Paleto.",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 23, 2026, Dispatch received an alert regarding a robbery at Blaine C",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.12 Grand Larceny Federal Banks",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Deny Dark - Processed by #60017 Briggs Blackthorn",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Deputies had reasonable suspicion to believe the suspects were involved in a ban",
+          "state": "OK"
+        }
+      },
+      "commander": "#62035 Gibbson R (First Responder & IC)",
+      "date": "23/11/2026",
+      "id": 20876,
+      "status": "OK",
+      "title": "LSSD LSPD SASP REPORT | #20876 | BLAINE COUNTY BANKS ROBBERY | 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20876"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Area sekitar Pacific Bank, dilanjutkan dengan pengejaran hingga lokasi yang digu",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Hari/Tanggal: Senin, 23 November 2026",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Suspect diduga terlibat dalam aktivitas perdagangan narkotika. Dalam proses peng",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Kipli Rush - Processed by #71212 Jun De C",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Petugas mendapati sejumlah suspect sedang melakukan aktivitas penjualan narkotik",
+          "state": "OK"
+        }
+      },
+      "commander": "IC 7016 Karim Herza, 62035 Gibbson R",
+      "date": "23/11/2026",
+      "id": 20877,
+      "status": "OK",
+      "title": "LSPD Report | Drugs Seling to Aggravated Battery to Goverment Employee | Clinton Avn",
+      "url": "https://mdt.imeroleplay.com/incident/20877"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Route 68",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Terdapat adanya perampokan Kontainer di Route 68, Sandy Shores terdapat 2 suspec",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Terlihat adanya 2 suspect dan 1 hostage dengan 1 kendaraan dan kabur dari kejara",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Terdapat panggilan dispatch adanya perampokan container di Route 68",
+          "state": "OK"
+        }
+      },
+      "commander": "#61031 Han G",
+      "date": "23/11/2026",
+      "id": 20878,
+      "status": "OK",
+      "title": "LSSD LSPD | Cargo Robbery at Route 68 | 23/11/2026 | 20878",
+      "url": "https://mdt.imeroleplay.com/incident/20878"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Bay City Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "(3)12 Grand Larceny Federal Bank",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Robbery",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "adanya laporan perampokan di maze bank",
+          "state": "OK"
+        }
+      },
+      "commander": "#71320 Niko Stanley, #7017 Rahayu Ambrose 2nd ic__",
+      "date": "23/11/2026",
+      "id": 20879,
+      "status": "OK",
+      "title": "20879 LSPD REPORT | FEDERAL BANK AT BAY CITY AVE",
+      "url": "https://mdt.imeroleplay.com/incident/20879"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Grapeseed",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "On November 23, 2026, I, Deputy Boy, received a dispatch call regarding a report",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "The suspect, identified as Devon Price, failed to comply with verbal commands is",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Devon Price - Processed by #60018 Rio Honda",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "On November 23, 2026, Deputy Boy received a dispatch call reporting a vehicle bo",
+          "state": "OK"
+        }
+      },
+      "commander": "#62049 Siah Boy",
+      "date": "23/11/2026",
+      "id": 20880,
+      "status": "OK",
+      "title": "LSSD Report | Vehicle Boosting at Grapeseed | 23 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20880"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "bay city ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "pada saat officer sedang berpatroli terdpaat 61 sedang berjualan di bay city ave",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)09. Drugs selling",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "brandhising narcotic",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Mahes Sanjaya - Processed by #7006 Joni Riverra",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "penjualan narkoba di bay city ave",
+          "state": "OK"
+        }
+      },
+      "commander": "72210 Rehan Gosep",
+      "date": "23/11/2026",
+      "id": 20881,
+      "status": "OK",
+      "title": "LSPD Report | Drug Selling at Bay City Ave | 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20881"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "Approx. at XXX GMT +7, a commotion happened in front of Alta PD with 7 garbage t",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "23/11/2026",
+      "id": 20882,
+      "status": "OK",
+      "title": "LSPDxLSSDxSASP | Obstruction Public Duty | 20882",
+      "url": "https://mdt.imeroleplay.com/incident/20882"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "23/11/2026",
+      "id": 20883,
+      "status": "OK",
+      "title": "LSPD REPORT | BRANDSIHING NARCOTIC | ALTA STATION | 23/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20883"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "vANGELICO pROPERTY",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Officer mendapatkan laporan Robbery Vangelico. Officer merespon dan sesampainya ",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Saat di situasi terlihat suspect melakukan hostaging setelah melakukan Robery",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Officer sedang melakukan Patroli dan menerima laporan Roberry di Vangelico Prope",
+          "state": "OK"
+        }
+      },
+      "commander": "#72327 Elisa Hamerson J",
+      "date": "24/11/2026",
+      "id": 20884,
+      "status": "OK",
+      "title": "LSPD Report | Robbery to Vangelico Property | 24/01/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20884"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Great Ocean Highway - Under Milbase",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "saat saya melakukan patrol biasa saya melihat seorang terjatuh dari mobil karena",
+          "state": "OK"
+        }
+      },
+      "commander": "#61045 Orlen Elmilo",
+      "date": "24/11/2026",
+      "id": 20885,
+      "status": "OK",
+      "title": "20885| LSSD Report | brandishing weapon di terowongan millbase| 24/01/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20885"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Catfish View",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Saat sedang bertugas, unit menerima sinyal Panic Button dari area Step City yang",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(1)31. Kidnapping of a Government Employees",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Unit melakukan pendekatan dan upaya negosiasi dengan para suspect untuk menyeles",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Nuel Verstappen proses by #7070 Ucup Meletup",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Unit menerima sinyal Panic Button dari area Step City yang mengindikasikan adany",
+          "state": "OK"
+        }
+      },
+      "commander": "#6004 Akbar Kadabra, #6001 Munchauzen Gale Ibrahim ( 2nd IC )",
+      "date": "24/11/2026",
+      "id": 20886,
+      "status": "OK",
+      "title": "LSSD LSPD SASP | #20886 | Kidnapping to Goverment Employee | 24/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20886"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Hanger Way",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "(6)03. Felony Possession of a Schedule II Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Braindishing narcotics",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Jont Ness - Processed by #71325 Kael Osteon",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "saat saya melakukan patrol biasa saya melihat seorang berjualan Narkotika dihang",
+          "state": "OK"
+        }
+      },
+      "commander": "#164 Billy Teker",
+      "date": "24/11/2026",
+      "id": 20887,
+      "status": "OK",
+      "title": "SASP/LSPD/LSSD REPORT | Drug selling at hanger way | 24/11/2026 | 20887",
+      "url": "https://mdt.imeroleplay.com/incident/20887"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Baycity Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "saat saya melakukan patrol biasa saya melihat seorang berjualan Narkotika dibayc",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Drug Selling at baycity avenue",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Thea Kingsleigh Forceck - Processed by #60024 Deputy Mark Clifton",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "saat saya melakukan patrol biasa saya melihat seorang berjualan Narkotika dibayc",
+          "state": "OK"
+        }
+      },
+      "commander": "#164 - Billy Teker",
+      "date": "24/11/2026",
+      "id": 20888,
+      "status": "OK",
+      "title": "SASP/LSPD/LSSD REPORT | Drug selling at Baycity Ave | 24/11/2026 | 20888",
+      "url": "https://mdt.imeroleplay.com/incident/20888"
+    },
+    {
+      "approvedBySupervisor": false,
+      "checks": {
+        "location": {
+          "sample": "Palomino Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada 24 November 2026 sekitar pukul 11.36, saya, Kael Osteon, bersama officer pe",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setelah dilakukan pengejaran kendaraan (vehicle pursuit) selama kurang lebih 10 ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Vano De Luxe - Processed by #62032 Mat Anee",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 24 November 2026 sekitar pukul 11.36, dispatch menerima laporan mengenai du",
+          "state": "OK"
+        }
+      },
+      "commander": "#71325 Kael Osteon",
+      "date": "24/11/2026",
+      "id": 20889,
+      "status": "OK",
+      "supervisorApproval": "",
+      "title": "SASP/LSPD/LSSD REPORT | Drug selling at Palomino Ave | 24/11/2026 | 20889",
+      "url": "https://mdt.imeroleplay.com/incident/20889"
+    },
+    {
+      "approvedBySupervisor": false,
+      "checks": {
+        "location": {
+          "sample": "Drug Selling at Alta St",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "(6)08. Distribute of a Schedule Category Controlled Substances",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Rio Careon - Processed by #60024 Deputy Mark Clifton",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#164 Billy Teker",
+      "date": "24/11/2026",
+      "id": 20890,
+      "status": "OK",
+      "supervisorApproval": "",
+      "title": "SASP/LSPD/LSSD REPORT | Drug selling at Alta st | 24/11/2026 | 20890",
+      "url": "https://mdt.imeroleplay.com/incident/20890"
+    },
+    {
+      "approvedBySupervisor": false,
+      "checks": {
+        "location": {
+          "sample": "Strawberry Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada 24 November 2026, sekitar pukul 11.54, saya, Kael Osteon, bersama dengan pe",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Tersangka Kaelz Quy dan Apol Es Chalamet terlibat dalam tindak pidana perampokan",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Apol Es Chalamet - Processed by #61030 Daniel Morales",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 24 November 2026, sekitar pukul 11.54, unit menerima laporan dispatch menge",
+          "state": "OK"
+        }
+      },
+      "commander": "#71 LINCOLN 325 Kael Osteon",
+      "date": "24/11/2026",
+      "id": 20891,
+      "status": "OK",
+      "supervisorApproval": "",
+      "title": "LSPD/LSSD/SASP Report | Laundromart Robbery at Strawberry Ave | 24 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20891"
+    },
+    {
+      "approvedBySupervisor": false,
+      "checks": {
+        "location": {
+          "sample": "Occopution Ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Saya (61006) Bido Saputra Merespon adanya penjualan narkotika di depan kantor po",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "(5) 07. Resisting Arrest",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "saat di hampiri susspect resisting arrest pada kami tannyakan",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "ANTARES VOLDIGOAD - Processed by #60024 Deputy Mark Clifton",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Kami melihat adanya 1 kendaraan yang keluar dari lokasi laporan drug selling di ",
+          "state": "OK"
+        }
+      },
+      "commander": "#71203 Doel Jan Pieter",
+      "date": "24/11/2026",
+      "id": 20892,
+      "status": "OK",
+      "supervisorApproval": "",
+      "title": "LSPD LSSD REPORT | Braindishing Narkotika at Occopution Ave | 24/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20892"
+    },
+    {
+      "approvedBySupervisor": false,
+      "checks": {
+        "location": {
+          "sample": "portola drv",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada tanggal 24/11/2026 pukul 13.50 terjadi perampokan dan penyandraan yang dila",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "Terjadi perampokan dan penyandraan oleh 2 suspect dan 1 civillian di vangelico p",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "Alarm perampokan vangelico di portola drv berbunyi",
+          "state": "OK"
+        }
+      },
+      "commander": "#7103 liam a mccartney",
+      "date": "24/11/2026",
+      "id": 20893,
+      "status": "OK",
+      "supervisorApproval": "",
+      "title": "LSPD/LSSD REPORT | VANGELICO HEIST AT PORTOLA DRIVE | 24/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20893"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Roxwood bank heist at Riverfront ave",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Pada 24 November 2026 pukul 14:00, saya, Unit 62-KING-050, menerima panggilan di",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.12 Grand Larceny Federal Banks ( PACIFIC BANK ROBBERY , COUNTY AND MAZE BANK _",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Di lokasi kejadian, sekitar 10 orang pelaku teridentifikasi menggunakan senjata ",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "reasonableSuspicion": {
+          "sample": "Pada 24 November 2026 pukul 14:00, Unit 62-KING-050 menerima laporan dispatch me",
+          "state": "OK"
+        }
+      },
+      "commander": "FIRST IC : #62050 Alex WIliam, SEECOND IC : #62012 Grace Pentachrome, TACTICAL IC : #60017 Briggs Blackthorn",
+      "date": "24/11/2026",
+      "id": 20894,
+      "status": "OK",
+      "title": "LSSD/LSPD REPORT | ROXWOOD BANK HEIST AT RIVERFRONT AVE | 24/11/2026",
+      "url": "https://mdt.imeroleplay.com/incident/20894"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "RIVERFRONT AVE",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "When deputy patrol arround county, we got dispatch call there's a multiple perso",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "SELL DRUGS",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "DRUGS SELLINGS",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Bagol Ciaw - Processed by #60024 Deputy Mark Clifton",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "DISPATCH CALL ARROUND RIVERFRONT",
+          "state": "OK"
+        }
+      },
+      "commander": "#6012 JACCK PENTACHROME",
+      "date": "24/11/2026",
+      "id": 20895,
+      "status": "OK",
+      "title": "SASP/LSPD/LSSD REPORT | Drug selling at RIVERFRONT AVE | 24/11/2026 | 20895",
+      "url": "https://mdt.imeroleplay.com/incident/20895"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Strawberry Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Setelah menerima laporan dari warga terkait dugaan perampokan di Laundromart yan",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setelah menerima laporan kami mendapatkan mobil Audi Rs dan 3 orang suspect sert",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Thomas Alvarez - Processed by #71212 Jun De Constine",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Adanya laporan dari warga bahwa terjadinya perampokan laundromart di strawberry ",
+          "state": "OK"
+        }
+      },
+      "commander": "#71208 Jovel Ackeric",
+      "date": "24/11/2026",
+      "id": 20896,
+      "status": "OK",
+      "title": "LSPD/LSSD/SASP Report | Laundromart Robbery at Strawberry Ave | 24 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20896"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "Strawberry Avenue",
+          "state": "OK"
+        },
+        "narrative": {
+          "sample": "Setelah menerima laporan dari warga terkait dugaan perampokan di Laundromart yan",
+          "state": "OK"
+        },
+        "penalCode": {
+          "sample": "3.14 Grand Larcency Major Property",
+          "state": "OK"
+        },
+        "probableCause": {
+          "sample": "Setelah menerima laporan kami mendapatkan mobil Audi Rs dan 3 orang suspect sert",
+          "state": "OK"
+        },
+        "processedSuspect": {
+          "sample": "Thomas Alvarez - Processed by #71212 Jun De Constine",
+          "state": "OK"
+        },
+        "reasonableSuspicion": {
+          "sample": "Adanya laporan dari warga bahwa terjadinya perampokan laundromart di strawberry ",
+          "state": "OK"
+        }
+      },
+      "commander": "#71208 Jovel Ackeric",
+      "date": "24/11/2026",
+      "id": 20897,
+      "status": "OK",
+      "title": "LSPD/LSSD/SASP Report | Laundromart Robbery at Strawberry Ave | 24 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20897"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "24/11/2026",
+      "id": 20898,
+      "status": "OK",
+      "title": "LSSD/SASP Report | Drug selling at Clinton avenue | 24 Nov 2026",
+      "url": "https://mdt.imeroleplay.com/incident/20898"
+    },
+    {
+      "checks": {
+        "location": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "narrative": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "penalCode": {
+          "sample": "XXX (JANGAN ISI BELONGINGS ONLY, JANGAN MALAS!)",
+          "state": "DEFAULT"
+        },
+        "probableCause": {
+          "sample": "",
+          "state": "EMPTY"
+        },
+        "processedSuspect": {
+          "sample": "Suspect Name A - Processed by #XXX Officer/Deputy Name",
+          "state": "DEFAULT"
+        },
+        "reasonableSuspicion": {
+          "sample": "",
+          "state": "EMPTY"
+        }
+      },
+      "commander": "#XXXXX Name",
+      "date": "24/11/2026",
+      "id": 20899,
+      "status": "OK",
+      "title": "Officer involved Shooting at suburban alta pd",
+      "url": "https://mdt.imeroleplay.com/incident/20899"
+    }
+  ]
+}

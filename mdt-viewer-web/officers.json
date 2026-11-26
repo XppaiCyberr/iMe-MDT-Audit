@@ -1,0 +1,1172 @@
+[
+  {
+    "badge": "007",
+    "name": "Daxton Noa",
+    "rank": "Commissioner",
+    "station": "BOARD OF COMMISSIONERS"
+  },
+  {
+    "badge": "001",
+    "name": "Leon Stark",
+    "rank": "Commissioner",
+    "station": "BOARD OF COMMISSIONERS"
+  },
+  {
+    "badge": "003",
+    "name": "Munich Quill",
+    "rank": "Commissioner",
+    "station": "BOARD OF COMMISSIONERS"
+  },
+  {
+    "badge": "006",
+    "name": "Erwin Blackthorn",
+    "rank": "Assistant Commissioner",
+    "station": "BOARD OF COMMISSIONERS"
+  },
+  {
+    "badge": "7000",
+    "name": "Satria Gelassen",
+    "rank": "Chief of Police",
+    "station": "HIGH COMMAND"
+  },
+  {
+    "badge": "7001",
+    "name": "Mocay Gelassen",
+    "rank": "Assistant Chief of Police",
+    "station": "PATROL OPS"
+  },
+  {
+    "badge": "7002",
+    "name": "AlvarezYzn Malaka Villanueva",
+    "rank": "Assistant Chief of Police",
+    "station": "SPECIAL OPS"
+  },
+  {
+    "badge": "7003",
+    "name": "Elang Calix",
+    "rank": "Assistant Chief of Police",
+    "station": "OIB"
+  },
+  {
+    "badge": "7004",
+    "name": "Nacho Murphylaw",
+    "rank": "Assistant Chief of Police",
+    "station": "ASB"
+  },
+  {
+    "badge": "7005",
+    "name": "Datuak Chaniago",
+    "rank": "Assistant Chief of Police",
+    "station": "PSB"
+  },
+  {
+    "badge": "7006",
+    "name": "Joni Riverra",
+    "rank": "Deputy Chief of Police",
+    "station": "PATROL OPS"
+  },
+  {
+    "badge": "7007",
+    "name": "Ken Jeder",
+    "rank": "Deputy Chief of Police",
+    "station": "SPECIAL OPS"
+  },
+  {
+    "badge": "7009",
+    "name": "Aaron Aldrich",
+    "rank": "Deputy Chief of Police",
+    "station": "ASB"
+  },
+  {
+    "badge": "7016",
+    "name": "Karim Herza",
+    "rank": "Commander",
+    "station": "METRO"
+  },
+  {
+    "badge": "7017",
+    "name": "Rahayu Arsenia Ambrose",
+    "rank": "Commander",
+    "station": "Internal Affairs"
+  },
+  {
+    "badge": "7018",
+    "name": "Kalea Clayton Osvald",
+    "rank": "Commander",
+    "station": "MCD"
+  },
+  {
+    "badge": "7021",
+    "name": "Buco Lexano",
+    "rank": "Commander",
+    "station": "HSIU"
+  },
+  {
+    "badge": "7022",
+    "name": "Junpei Velasquez Ambrose",
+    "rank": "Commander",
+    "station": "Advocacy & Legal Affairs"
+  },
+  {
+    "badge": "7023",
+    "name": "Aldof Reyz",
+    "rank": "Commander",
+    "station": "PATROL OPS"
+  },
+  {
+    "badge": "7037",
+    "name": "Darius Petrov",
+    "rank": "Captain",
+    "station": "ASD"
+  },
+  {
+    "badge": "7038",
+    "name": "Steven William",
+    "rank": "Captain",
+    "station": "HSIU"
+  },
+  {
+    "badge": "7040",
+    "name": "Zaper Quinn Villanueva",
+    "rank": "Captain",
+    "station": "RED"
+  },
+  {
+    "badge": "7042",
+    "name": "Bailey Beneviento",
+    "rank": "Captain",
+    "station": "Public Affairs"
+  },
+  {
+    "badge": "7062",
+    "name": "BONAR NAIHAHAHOHO MH",
+    "rank": "Lieutenant",
+    "station": "SWAT"
+  },
+  {
+    "badge": "7063",
+    "name": "Awan D Cartier",
+    "rank": "Lieutenant",
+    "station": "SWAT"
+  },
+  {
+    "badge": "7064",
+    "name": "Tevent Riverra",
+    "rank": "Lieutenant",
+    "station": "ASD"
+  },
+  {
+    "badge": "7067",
+    "name": "Victoria Berlin Valencaera",
+    "rank": "Lieutenant",
+    "station": "Public Affairs (Communication & External Relations)"
+  },
+  {
+    "badge": "7068",
+    "name": "Ramon Teramon Amamiya",
+    "rank": "Lieutenant",
+    "station": "Internal Affairs"
+  },
+  {
+    "badge": "7069",
+    "name": "Kazukii Hayakawa Ambrose",
+    "rank": "Lieutenant",
+    "station": "RED Recruitment"
+  },
+  {
+    "badge": "7070",
+    "name": "Ucup Meletup",
+    "rank": "Lieutenant",
+    "station": "RED Training"
+  },
+  {
+    "badge": "74001",
+    "name": "Jacob Reed",
+    "rank": "Captain",
+    "station": "MCD"
+  },
+  {
+    "badge": "74002",
+    "name": "Fiorella D Cartier",
+    "rank": "Lieutenant",
+    "station": "Head of Homicide"
+  },
+  {
+    "badge": "74101",
+    "name": "Aziel Arkhana",
+    "rank": "Detective III",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74102",
+    "name": "Ray Citato",
+    "rank": "Detective III",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74103",
+    "name": "Meifanny Lorenta",
+    "rank": "Detective III",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74104",
+    "name": "Charlie Clifton",
+    "rank": "Detective III",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74105",
+    "name": "Talita Cloud Osvald",
+    "rank": "Detective III",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74106",
+    "name": "Sarah Romanov",
+    "rank": "Detective III",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74201",
+    "name": "Putri Luther King",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74202",
+    "name": "Jason Duval",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74204",
+    "name": "Oliver Queen",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74205",
+    "name": "Martin Osvald",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74206",
+    "name": "Kimberly Corman",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74207",
+    "name": "James R. Reed",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74208",
+    "name": "Dadang Sungkar",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74209",
+    "name": "Kante Kusuma",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74210",
+    "name": "PaoPao D. Cartier",
+    "rank": "Detective II",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74301",
+    "name": "Kimberly Biscoff",
+    "rank": "Detective I",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74302",
+    "name": "Aca Putri",
+    "rank": "Detective I",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74303",
+    "name": "William Turner",
+    "rank": "Detective I",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74306",
+    "name": "Fyrdochenkov Miroven",
+    "rank": "Detective I",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74307",
+    "name": "Meliodas Griezman",
+    "rank": "Detective I",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "74308",
+    "name": "Amberly Nadlyne",
+    "rank": "Detective I",
+    "station": "DETECTIVES"
+  },
+  {
+    "badge": "71001",
+    "name": "Nick Cortez",
+    "rank": "Captain",
+    "station": "STATION COMMAND"
+  },
+  {
+    "badge": "72001",
+    "name": "Felix Jackson Villanueva",
+    "rank": "Captain",
+    "station": "STATION COMMAND"
+  },
+  {
+    "badge": "71003",
+    "name": "Juvelle B Osvald",
+    "rank": "Lieutenant",
+    "station": "STATION COMMAND"
+  },
+  {
+    "badge": "72002",
+    "name": "Noveno B Riverra",
+    "rank": "Lieutenant",
+    "station": "STATION COMMAND"
+  },
+  {
+    "badge": "72003",
+    "name": "Benji N Sylvester",
+    "rank": "Lieutenant",
+    "station": "STATION COMMAND"
+  },
+  {
+    "badge": "71101",
+    "name": "Gogon Riverra",
+    "rank": "Sergeant II",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71103",
+    "name": "Liam Alexander Mccartney",
+    "rank": "Sergeant II",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71104",
+    "name": "Jason Max",
+    "rank": "Sergeant II",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72105",
+    "name": "Aldan Y. Malak",
+    "rank": "Sergeant II",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71201",
+    "name": "Bilal Einar",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71202",
+    "name": "Reno Arab",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71203",
+    "name": "Doel Jan Pieter",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71204",
+    "name": "Bryant W Norgard",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71205",
+    "name": "Keshi Reverine",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71206",
+    "name": "Miko Mizu",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71207",
+    "name": "Kyle Mckenzie",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71208",
+    "name": "Jovel Ackeric",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71209",
+    "name": "Maximilian Stark",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71210",
+    "name": "Axel Mahardika",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71211",
+    "name": "Daniil Alexandria",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71212",
+    "name": "Jun De Constine",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71213",
+    "name": "Joeru Ashford Petrikov",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71214",
+    "name": "Justin Q Villanueva",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71215",
+    "name": "Marcellino Turner",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72201",
+    "name": "Azerion D Golden",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72202",
+    "name": "Boim Cantona",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72203",
+    "name": "Gala Gelassen",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72204",
+    "name": "Bella B Velmoraine",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72205",
+    "name": "John Winstonfield",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72206",
+    "name": "Karen C Stark",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72207",
+    "name": "Sza Clementine Murphylaw",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72208",
+    "name": "Aidan Strange",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72210",
+    "name": "Rehan Gosep",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72212",
+    "name": "Pyollilo L Cuwtiz",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "72213",
+    "name": "Agus Tepar",
+    "rank": "Sergeant I",
+    "station": "SUPERVISORS"
+  },
+  {
+    "badge": "71301",
+    "name": "Liam Olsen",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71302",
+    "name": "Milo Meletup",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71303",
+    "name": "Axel Gleenson",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71304",
+    "name": "Tennq G Mccoy",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71305",
+    "name": "DJOSUA LAW",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71306",
+    "name": "Rex Vans Dietriech",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71307",
+    "name": "Smokey Blame",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71308",
+    "name": "Hayato K Adre",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71309",
+    "name": "KRIS WU",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71310",
+    "name": "Gegey Alvarez",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71311",
+    "name": "Takahiro Sacchi",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71312",
+    "name": "Aaron Zayn",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71313",
+    "name": "Nakai San",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71314",
+    "name": "KOBAR KORNELLO",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71315",
+    "name": "Mike Baning",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71316",
+    "name": "Hayate Jayendra",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71317",
+    "name": "Yuna Mikari",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71318",
+    "name": "Xylo Boom",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71319",
+    "name": "Julian Wayne",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71320",
+    "name": "Niko Stanley",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71321",
+    "name": "Riz Strife",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71322",
+    "name": "Raleigh Ford",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71323",
+    "name": "Velisse Kazumi Luciano",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71324",
+    "name": "Sugeng Laksana",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71325",
+    "name": "Kael Osteon",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71326",
+    "name": "Gareth Bale",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71327",
+    "name": "Billy Teker",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71328",
+    "name": "Broodie Zero Ackeric",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71329",
+    "name": "Made Wookie",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72301",
+    "name": "Librae G Riley",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72302",
+    "name": "Murasaki Soya",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72303",
+    "name": "Agera Ger",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72304",
+    "name": "Zoey D Bweok",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72305",
+    "name": "Bongkeng Sans",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72306",
+    "name": "Enzo Alejandro",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72307",
+    "name": "Kuro Ezra",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72308",
+    "name": "Kenshi Sandria Ambrose",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72309",
+    "name": "Sza Clementine Murphylaw",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72310",
+    "name": "Alex Morel",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72311",
+    "name": "Gerry L Villanueva",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72312",
+    "name": "Agus Tepar",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72313",
+    "name": "Leman Setut",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72314",
+    "name": "Cody Luc. Seneschal Valonforth",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72315",
+    "name": "De Mario Garcia",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72316",
+    "name": "Jamaludin Zutherland",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72318",
+    "name": "Justin De Cartville",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72321",
+    "name": "Alejandro Delpino",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72322",
+    "name": "Lunazeline B. Stark",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72323",
+    "name": "Louie Nathaniel Mccartney",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72327",
+    "name": "Elisa Hamerson Jonathan",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72330",
+    "name": "Kim Ashiro Miyamura",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72331",
+    "name": "Ethan Skyes",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72333",
+    "name": "Rei Storm",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72336",
+    "name": "Thomas Riverra",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72339",
+    "name": "Sainz Lando",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72340",
+    "name": "Ark Sylvester",
+    "rank": "Police Officer III",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71401",
+    "name": "Erica Akiho Cartier",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71402",
+    "name": "Alex Morel",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71403",
+    "name": "AHORRI DJAHOEFFMANN",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71404",
+    "name": "Caspian Sinclair",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71406",
+    "name": "Saeza Riverra",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71407",
+    "name": "SIMON RILEY",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71409",
+    "name": "Bro Jhue",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71410",
+    "name": "Jayden Park",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71411",
+    "name": "Chen Yu",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71412",
+    "name": "Mitsuko Luther George",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71413",
+    "name": "Saeza Riverra",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71414",
+    "name": "Rafless Diyandra",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71415",
+    "name": "Jar Kocoys",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71416",
+    "name": "Kello Osvald",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71417",
+    "name": "Oita Lee",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71418",
+    "name": "Ley Alexander",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71420",
+    "name": "Lucius Arion",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72401",
+    "name": "Junior Esbarco",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72402",
+    "name": "Devil Show",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72405",
+    "name": "ALANA W HOYAWILAGA",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72408",
+    "name": "Youzi Remontadah",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72410",
+    "name": "Valentine Anastacius Barkley",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72416",
+    "name": "Borland Kusuma",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72417",
+    "name": "Nero Leonard",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72418",
+    "name": "Flins Valerius Decartville",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72419",
+    "name": "Don Dasco",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72420",
+    "name": "Anna Adriana Valonforth",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72422",
+    "name": "Mikhail Morozov",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72426",
+    "name": "Bejo Kesandung",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72427",
+    "name": "Benjamin Salahan",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72435",
+    "name": "Zoey Cassander",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72439",
+    "name": "Arthur William",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72440",
+    "name": "Benedetta Stark",
+    "rank": "Police Officer II",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71501",
+    "name": "Farrel Horeg",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71505",
+    "name": "Dudun Ya Sallam",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71507",
+    "name": "Izzy A Nakashima",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71510",
+    "name": "Mas Ibe",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71511",
+    "name": "Muhammad Musa",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71513",
+    "name": "Danzio Fujimiya",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "71537",
+    "name": "Luthan Pandjaitan",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72501",
+    "name": "Alrohim Skylar",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72502",
+    "name": "Dhywa M Lawrent",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72504",
+    "name": "Hans Alexander Baron",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72508",
+    "name": "Pavel Petrov",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72510",
+    "name": "Pixyd Wonka",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72520",
+    "name": "Alexander Luice",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72524",
+    "name": "Hadzee D Nakashima",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72534",
+    "name": "Leo Rikardo",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72540",
+    "name": "Rhyn Orine",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72541",
+    "name": "Khaslana Kennedy",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  },
+  {
+    "badge": "72543",
+    "name": "James Brong",
+    "rank": "Rookie",
+    "station": "NON-COMMISSIONED STAFF"
+  }
+]

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iMe MDT Audit</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="toolbar">
+      <div class="brand">MDT</div>
+
+      <div class="range-group">
+        <label class="num-field">
+          <span>FROM</span>
+          <input id="fromInput" type="number" min="1" placeholder="1000" autocomplete="off" />
+        </label>
+        <span class="range-dash">&ndash;</span>
+        <label class="num-field">
+          <span>TO</span>
+          <input id="toInput" type="number" min="1" placeholder="1020" autocomplete="off" />
+        </label>
+        <span id="previewCount" class="queue-pill">0</span>
+      </div>
+
+      <label class="timeout-wrap" title="Timeout per incident (seconds)">
+        <span>TTL</span>
+        <input id="timeoutInput" type="number" min="2" max="30" value="6" />
+        <span>s</span>
+      </label>
+
+      <button id="navModeBtn" class="btn" type="button" title="Toggle between SPA (single connection) and URL (full reload per MDT)">NAV: SPA</button>
+
+      <div class="btn-group">
+        <button id="startBtn" class="btn btn-solid">Scan</button>
+        <button id="stopBtn" class="btn" disabled>Stop</button>
+        <button id="recheckFailedBtn" class="btn" disabled title="Retry all NOT FOUND / ERROR rows">Retry Failed</button>
+        <button id="clearBtn" class="btn">Clear</button>
+      </div>
+
+      <div class="spacer"></div>
+
+      <div class="btn-group">
+        <button id="copyDiscordBtn" class="btn" disabled title="Copy Discord audit summary of incomplete reports">Discord</button>
+        <button id="copyTsvBtn" class="btn" disabled title="Copy TSV for Google Sheets / Excel">TSV</button>
+        <button id="exportCsvBtn" class="btn" disabled title="Download CSV">CSV</button>
+        <button id="exportMdBtn" class="btn" disabled title="Download Markdown table">MD</button>
+        <button id="exportJsonBtn" class="btn" disabled title="Export data.json for the public read-only website">JSON</button>
+        <a class="btn nav-link" href="status.html" title="View scanned ID coverage &amp; gaps">Status</a>
+        <a class="btn nav-link" href="deputies.html" title="Manage LSSD &amp; LSPD Roster">Roster</a>
+        <button id="tutorialBtn" class="btn" type="button" title="How to use iMe MDT Audit">Tutorial</button>
+      </div>
+    </header>
+
+    <div class="progress-track">
+      <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+    </div>
+
+    <div class="meta-bar">
+      <div class="dept-filters" id="deptFilters">
+        <button class="filter-btn active" data-dept="ALL">ALL</button>
+        <button class="filter-btn f-lspd" data-dept="LSPD">LSPD</button>
+        <button class="filter-btn f-lspd" data-dept="LSPD_IC" title="Incident Commander confirmed in LSPD roster">LSPD IC</button>
+        <button class="filter-btn f-lssd" data-dept="LSSD">LSSD</button>
+        <button class="filter-btn f-lssd" data-dept="LSSD_IC" title="Incident Commander confirmed in LSSD roster">LSSD IC</button>
+        <button class="filter-btn f-saspr" data-dept="SASPR">SASPR</button>
+        <button class="filter-btn" data-dept="OTHER">OTHER</button>
+      </div>
+      <div class="sep"></div>
+      <button id="issuesOnlyBtn" class="filter-btn f-issues" type="button" title="Show only incidents with DEFAULT / EMPTY / MISSING sections">ISSUES</button>
+      <button id="toggleDateBtn" class="filter-btn active" type="button" title="Show/hide Date column">DATE: ON</button>
+      <div class="sep"></div>
+      <input id="searchInput" class="search-input search-compact" type="text" placeholder="Filter ID, title, IC..." autocomplete="off" />
+      <span id="summaryStats" class="mono muted"></span>
+      <span id="statusText" class="status-text">Idle</span>
+      <span id="errorBox" class="error-inline hidden"></span>
+      <span id="toast" class="toast"></span>
+      <span id="progressCount" class="mono muted">0 / 0</span>
+    </div>
+
+    <main class="table-wrap">
+      <table id="resultsTable">
+        <thead>
+          <tr>
+            <th class="col-id sortable" data-sort="id">ID</th>
+            <th class="col-title sortable" data-sort="title">MDT Title</th>
+            <th class="col-date sortable" data-sort="date">Date</th>
+            <th class="col-ic sortable" data-sort="commander">First Responder / IC</th>
+            <th class="col-chk">Main Penal Code</th>
+            <th class="col-chk">Location</th>
+            <th class="col-chk">Reasonable Suspicion</th>
+            <th class="col-chk">Probable Cause</th>
+            <th class="col-chk">Narrative</th>
+            <th class="col-chk">Processed Suspect</th>
+            <th class="col-status sortable" data-sort="status">Status</th>
+            <th class="col-act" title="Recheck incident"></th>
+          </tr>
+        </thead>
+        <tbody id="resultsBody">
+          <tr class="empty-row">
+            <td colspan="12">Enter <code>FROM</code> and <code>TO</code> incident IDs, then click Scan.</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+    <footer class="footer">
+      <span><strong>iMe MDT Audit</strong> &middot; XppaiCyber</span>
+      <div class="footer-links">
+        <a href="https://github.com/XppaiCyberr" target="_blank" rel="noopener">github.com/XppaiCyberr</a>
+        <span class="dot">&middot;</span>
+        <a class="link-bagibagi" href="https://bagibagi.co/xppaicyberr" target="_blank" rel="noopener">bagibagi.co/xppaicyberr</a>
+      </div>
+    </footer>
+  </div>
+
+  <div id="tutorialModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="tutorialTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <span id="tutorialTitle" class="mono">HOW TO USE &mdash; iMe MDT Audit</span>
+        <button id="closeTutorialBtn" class="btn" type="button">Close</button>
+      </div>
+      <ol class="tutorial-steps">
+        <li><strong>Log in to MDT</strong> &mdash; Open <code>mdt.imeroleplay.com</code> in Chrome and complete Steam login first.</li>
+        <li><strong>Set Range (<code>FROM</code> &ndash; <code>TO</code>)</strong> &mdash; Enter start and end incident IDs (or just one field for a single MDT). Keep <code>NAV: SPA</code> and <code>TTL: 6s</code> for fastest, rate-limit-safe scanning.</li>
+        <li><strong>Click <code>Scan</code></strong> &mdash; Checks each MDT in one background tab (100% read-only; never edits reports). Results persist and merge automatically without wiping previous scans.</li>
+        <li><strong>Filter &amp; Audit</strong> &mdash; Use department filters (<code>LSPD</code>, <code>LSPD IC</code>, <code>LSSD</code>, <code>LSSD IC</code>, <code>SASPR</code>), <code>ISSUES</code>, search, and column sorting. Reports with <em>Approval by Supervisor</em> show <code>APPROVED</code> and are excluded from issues.</li>
+        <li><strong>Recheck &amp; Fill Gaps</strong> &mdash; Click <code>&#8635;</code> on a row, <code>Retry Failed</code> for missed IDs, or open <code>Status</code> to view 100-ID coverage blocks and click any gap to scan it.</li>
+        <li><strong>Copy &amp; Export</strong> &mdash; Click <code>Discord</code> to copy a compact summary matching your active filter, <code>TSV</code>/<code>CSV</code>/<code>MD</code> for sheets, or <code>JSON</code> to export <code>data.json</code> for the public viewer.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

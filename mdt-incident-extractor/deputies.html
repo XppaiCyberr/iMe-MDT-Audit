@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roster — iMe MDT Audit</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="toolbar">
+      <a class="btn nav-link" href="app.html">&larr; Audit</a>
+
+      <div class="roster-tabs" id="rosterTabs">
+        <button class="filter-btn f-lssd active" data-roster="LSSD" type="button">LSSD</button>
+        <button class="filter-btn f-lspd" data-roster="LSPD" type="button">LSPD</button>
+      </div>
+
+      <form id="deputyForm" class="crud-form">
+        <input id="badgeInput" class="crud-input w-badge" type="text" placeholder="Badge" required autocomplete="off" />
+        <input id="nameInput" class="crud-input w-name" type="text" placeholder="Full Name" required autocomplete="off" />
+        <input id="rankInput" class="crud-input w-rank" type="text" placeholder="Rank" autocomplete="off" />
+        <input id="stationInput" class="crud-input w-station" type="text" placeholder="Station / Division" autocomplete="off" />
+        <button id="saveBtn" class="btn btn-solid" type="submit">Add</button>
+        <button id="cancelBtn" class="btn hidden" type="button">Cancel</button>
+      </form>
+
+      <div class="spacer"></div>
+
+      <div class="btn-group">
+        <button id="importBtn" class="btn" type="button" title="Import JSON">Import</button>
+        <input id="importFile" type="file" accept=".json,application/json" class="hidden" />
+        <button id="exportBtn" class="btn" type="button" title="Download JSON">Export</button>
+        <button id="resetBtn" class="btn" type="button" title="Reset active roster to default">Reset</button>
+      </div>
+    </header>
+
+    <div class="meta-bar">
+      <input id="searchInput" class="search-input" type="text" placeholder="Search badge, name, rank, station..." autocomplete="off" />
+      <span id="errorBox" class="error-inline hidden"></span>
+      <span id="toast" class="toast"></span>
+      <span id="countText" class="mono muted">0 personnel</span>
+    </div>
+
+    <main class="table-wrap">
+      <table class="deputy-table">
+        <thead>
+          <tr>
+            <th class="col-dep-badge">Badge</th>
+            <th class="col-dep-name">Name</th>
+            <th class="col-dep-rank">Rank</th>
+            <th class="col-dep-station">Station / Division</th>
+            <th class="col-dep-act">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="deputiesBody">
+          <tr class="empty-row">
+            <td colspan="5">Loading roster...</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+    <footer class="footer">
+      <span><strong>iMe MDT Audit</strong> &middot; XppaiCyber</span>
+      <div class="footer-links">
+        <a href="https://github.com/XppaiCyberr" target="_blank" rel="noopener">github.com/XppaiCyberr</a>
+        <span class="dot">&middot;</span>
+        <a class="link-bagibagi" href="https://bagibagi.co/xppaicyberr" target="_blank" rel="noopener">bagibagi.co/xppaicyberr</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="deputies.js"></script>
+</body>
+</html>

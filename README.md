@@ -6,6 +6,19 @@ Read-only auditing toolkit for `https://mdt.imeroleplay.com/` — built for Law 
 
 ---
 
+## Screenshots
+
+### Audit Dashboard
+![Audit Dashboard](./screenshot/Screenshot%202026-11-27%20054459.png)
+
+### Status & Coverage
+![Status and Coverage](./screenshot/Screenshot%202026-11-27%20054559.png)
+
+### Roster Manager (LSSD & LSPD)
+![Roster Manager](./screenshot/Screenshot%202026-11-27%20054552.png)
+
+---
+
 ## Repository Structure
 
 ```text

@@ -1,6 +1,10 @@
 # iMe MDT Audit
 
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install%20Extension-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/ime-mdt-audit/mmkhelipedbobmgfjmdpfeodlnnemale)
+
 Read-only auditing toolkit for `https://mdt.imeroleplay.com/` — built for Law Enforcement supervisors and Internal Affairs to quickly check incident report completeness, verify Incident Commander departments (**LSSD** / **LSPD**), track scanned ID coverage, and copy Discord-ready audit summaries.
+
+- **Official Chrome Web Store Extension:** https://chromewebstore.google.com/detail/ime-mdt-audit/mmkhelipedbobmgfjmdpfeodlnnemale
 
 > **100% Read-Only:** The Chrome extension never clicks **Join Editor**, never mutates DOM inputs, and never sends write requests to the MDT server. It only reads rendered report text into Chrome's local storage.
 
@@ -32,7 +36,13 @@ Read-only auditing toolkit for `https://mdt.imeroleplay.com/` — built for Law 
 
 ## Part 1: Chrome Extension (`mdt-incident-extractor/`)
 
-### 1. Installation (Load Unpacked)
+### 1. Installation
+
+#### Option A: Official Chrome Web Store *(Recommended)*
+Install directly from the Chrome Web Store:  
+👉 **https://chromewebstore.google.com/detail/ime-mdt-audit/mmkhelipedbobmgfjmdpfeodlnnemale**
+
+#### Option B: Manual Install (Load Unpacked)
 
 1. Download or clone this repository:
    ```bash

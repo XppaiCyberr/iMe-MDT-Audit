@@ -2,7 +2,11 @@
 
 Batch-extract **MDT Title**, **Date**, and **First Responder/Incident(s) Commander** from `https://mdt.imeroleplay.com/incident/<id>` for a range or list of incident IDs.
 
-## Install (Load Unpacked)
+## Install
+
+- **Official Chrome Web Store (Recommended):** https://chromewebstore.google.com/detail/ime-mdt-audit/mmkhelipedbobmgfjmdpfeodlnnemale
+
+### Manual Install (Load Unpacked)
 
 1. Open `chrome://extensions` in Chrome (or `edge://extensions` in Edge).
 2. Enable **Developer mode** (top-right toggle).
